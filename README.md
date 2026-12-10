@@ -5,10 +5,6 @@
 
 - 🌱 I’m currently learning **Frameworks, Power Bi, DSA etc**
 
-- 👯 I’m looking to collaborate on **Python & Data Science projects**
-
-- 💬 Ask me about **Python, C, NumPy**
-
 - 📫 How to reach me **ramshawansari@gmail.com**
 
 - 📄 Know about my experiences [https://drive.google.com/file/d/1b1Why5R-13kPgdu_mdQQUehDpvL4CAxC/view?usp=drive_link]
